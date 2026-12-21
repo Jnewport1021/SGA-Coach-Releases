@@ -1,8 +1,8 @@
 {
-  "version": "0.1.58",
-  "package": "SGACoach-0.1.58-win-x64.zip",
-  "packageUrl": "https://github.com/Jnewport1021/SGA-Coach-Releases/releases/download/v0.1.58/SGACoach-0.1.58-win-x64.zip",
-  "sha256": "16FA3C784A028DE830360049DC4915837F759501B46403DF92A5D82CEEE3122D",
-  "size": 71096694,
+  "version": "0.1.59",
+  "package": "SGACoach-0.1.59-win-x64.zip",
+  "packageUrl": "https://github.com/Jnewport1021/SGA-Coach-Releases/releases/download/v0.1.59/SGACoach-0.1.59-win-x64.zip",
+  "sha256": "597E3D301D72C35B9995D87CB7BEFDC9DEB21DD496FC0A66B6DD50AC7B36E5B7",
+  "size": 71098585,
   "executable": "SGACoach.exe"
 }
